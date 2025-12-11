@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+  <html lang="es">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Blackjack JS</title>
+      <link rel="stylesheet" href="style.css">
+      <link rel="icon" href="logo.png" type="image/png">
+    </head>
+    <body>
+      <h1>🃏 Blackjack contra la Máquina</h1>
+
+      <div class="game-container">
+        <div class="section">
+          <h2>Jugador</h2>
+          <div id="player-cards" class="cards"></div>
+          <p>Puntaje: <span id="player-score">0</span></p>
+        </div>
+
+        <div class="section">
+          <h2>Máquina</h2>
+          <div id="dealer-cards" class="cards"></div>
+          <p>Puntaje: <span id="dealer-score">?</span></p>
+        </div>
+      </div>
+
+      <div class="buttons">
+        <button id="btn-new">🔄 Nuevo juego</button>
+        <button id="btn-hit">➕ Pedir carta</button>
+        <button id="btn-stand">✋ Plantarse</button>
+      </div>
+
+      <h2 id="result" class="result"></h2>
+
+      <div class="stats">
+        <p>🏆 Victorias: <span id="wins">0</span></p>
+        <p>💀 Derrotas: <span id="losses">0</span></p>
+        <p>🤝 Empates: <span id="ties">0</span></p>
+      </div>
+
+      <script src="script.js"></script>
+    </body>
+  </html>
